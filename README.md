@@ -110,16 +110,17 @@ Event-driven notifications for an AI-powered admissions platform: publisher Lamb
 
 ## `03` Toolbox
 
-| Area | Tools & skills |
-|---|---|
-| **Cloud** | AWS Lambda, SNS, SES, DynamoDB, Aurora PostgreSQL, Cognito, API Gateway, CDK, CloudWatch |
-| **Security** | Wazuh SIEM, Suricata IDS, Greenbone/OpenVAS, Kali Linux, access control & hardening |
-| **Networking** | Cisco (VLANs, OSPF, HSRP, STP, IPsec VPN, ASA firewalls), Packet Tracer |
-| **Infrastructure** | Proxmox, TrueNAS (ZFS), Linux, Windows Server / Active Directory, Azure |
-| **Backend** | Node.js, Express, REST APIs, JWT & session auth, MongoDB / Mongoose |
-| **Frontend** | React, JavaScript, HTML, CSS, EJS |
-| **DevOps** | Git, GitHub Actions CI/CD, GitHub Projects |
-| **Languages** | Python, JavaScript, SQL |
+<table>
+<tr><th>Area</th><th>Stack</th></tr>
+<tr><td><b>Cloud</b></td><td><img src="https://skillicons.dev/icons?i=aws,azure,dynamodb,postgres&theme=dark" height="36" alt="aws,azure,dynamodb,postgres"/><br/>AWS Lambda, SNS, SES, Cognito, API Gateway, CDK, CloudWatch, Aurora PostgreSQL</td></tr>
+<tr><td><b>Security</b></td><td><img src="https://skillicons.dev/icons?i=kali,linux&theme=dark" height="36" alt="kali,linux"/><br/>Wazuh SIEM, Suricata IDS, Greenbone/OpenVAS, access control &amp; hardening</td></tr>
+<tr><td><b>Networking</b></td><td>Cisco (VLANs, OSPF, HSRP, STP, IPsec VPN, ASA firewalls), Packet Tracer</td></tr>
+<tr><td><b>Infrastructure</b></td><td>Proxmox, TrueNAS (ZFS), Linux, Windows Server / Active Directory</td></tr>
+<tr><td><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,jest&theme=dark" height="36" alt="nodejs,express,mongodb,jest"/><br/>Node.js, Express, REST APIs, JWT &amp; session auth, MongoDB / Mongoose, Jest</td></tr>
+<tr><td><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=react,vite,js,html,css&theme=dark" height="36" alt="react,vite,js,html,css"/><br/>React, Vite, JavaScript, HTML, CSS, EJS</td></tr>
+<tr><td><b>DevOps</b></td><td><img src="https://skillicons.dev/icons?i=git,github,githubactions&theme=dark" height="36" alt="git,github,githubactions"/><br/>Git, GitHub Actions CI/CD, GitHub Projects</td></tr>
+<tr><td><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=py,js&theme=dark" height="36" alt="py,js"/><br/>Python, JavaScript, SQL</td></tr>
+</table>
 
 ---
 
