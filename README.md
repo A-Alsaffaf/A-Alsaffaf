@@ -127,8 +127,8 @@ Event-driven notifications for an AI-powered admissions platform: publisher Lamb
 
 | Role | What I did |
 |---|---|
+| **Software Engineering programme** · General Assembly Middle East · Jul–Dec 2026 | Full-stack projects with Node.js, Express, MongoDB and React; team lead on Safqa. |
 | **Cloud Development Intern** · AWS Cloud Innovation Center · Feb–Jun 2026 | Built the alerts & notifications system for an AI-powered admissions platform on AWS serverless, as part of a 9-person team. |
-| **Software Engineering programme** · General Assembly Middle East · 2026 | Full-stack projects with Node.js, Express, MongoDB and React; team lead on Safqa. |
 | **BSc Cybersecurity** · Bahrain Polytechnic · 2021–2026 | Graduation SOC lab, network security architecture and cloud coursework. |
 
 ---
