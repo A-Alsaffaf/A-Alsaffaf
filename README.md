@@ -96,11 +96,28 @@ Event-driven notifications for an AI-powered admissions platform: publisher Lamb
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+
+### 🕸️ Networking Projects
+**Cisco enterprise networks · Packet Tracer**
+
+Three multi-site designs with full device configs and write-ups: an OSPF/IPv6 WAN across four GCC countries, a bank network with VLANs, HSRP, EtherChannel and NAT, and a defence-in-depth build with ASA firewalls, IPsec VPNs, IPS, AAA and Layer 2 security.
+
+`Cisco` `OSPF` `HSRP` `ASA` `IPsec VPN` `ACLs`
+
+[View repo ↗](https://github.com/A-Alsaffaf/networking-projects)
+
+</td>
+<td width="50%" valign="top">
 
 ### 👾 Minimal Pac-Man
-**Browser game in plain JavaScript** · a maze I designed, ghosts, lives, scoring, pause/mute and win/lose screens.
-`JavaScript` `HTML` `CSS` · [View code ↗](https://github.com/A-Alsaffaf/Project1_Pac-Man) · [Play ↗](https://a-alsaffaf.github.io/Project1_Pac-Man/)
+**Browser game in plain JavaScript**
+
+A maze I designed, ghosts, lives, scoring, pause/mute and win/lose screens.
+
+`JavaScript` `HTML` `CSS`
+
+[View code ↗](https://github.com/A-Alsaffaf/Project1_Pac-Man) · [Play ↗](https://a-alsaffaf.github.io/Project1_Pac-Man/)
 
 </td>
 </tr>
