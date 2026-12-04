@@ -22,7 +22,7 @@
 
 ## `01` About me
 
-I'm a **BSc Cybersecurity graduate from Bahrain Polytechnic** (GPA 3.63) who likes understanding how systems fit together, from the network up to the application.
+I'm a **Cybersecurity graduate from Bahrain Polytechnic** (Bachelor of ICT, GPA 3.63) who likes understanding how systems fit together, from the network up to the application.
 
 At the **AWS Cloud Innovation Center** I built the alerts and notifications system for an AI-powered admissions platform: event-driven Lambdas fanning out through SNS and SES, deployed as AWS CDK stacks, with a React frontend. My graduation project was an **in-house SOC lab** running Wazuh SIEM and Suricata IDS on Proxmox, which I validated with attack simulations from Kali Linux.
 
@@ -32,7 +32,7 @@ I'm currently completing **General Assembly's Software Engineering programme**, 
 
 | Quick facts | |
 |---|---|
-| 🎓 **Education** | BSc Cybersecurity · Bahrain Polytechnic (2026) · Software Engineering · General Assembly (2026) |
+| 🎓 **Education** | Bachelor of ICT, Cybersecurity · Bahrain Polytechnic (2026) · Software Engineering · General Assembly (2026) |
 | ☁️ **Cloud** | AWS serverless: Lambda, SNS, SES, DynamoDB, Cognito, API Gateway, CDK |
 | 🛡️ **Security** | SIEM/IDS, host monitoring, least-privilege hardening, attack simulation |
 | 🖧 **Infrastructure** | Proxmox, TrueNAS (ZFS), Cisco networking: VLANs, HSRP, IPsec VPN, ASA |
@@ -147,7 +147,7 @@ A maze I designed, ghosts, lives, scoring, pause/mute and win/lose screens.
 |---|---|
 | **Software Engineering programme** · General Assembly Middle East · Jul–Dec 2026 | Full-stack projects with Node.js, Express, MongoDB and React; team lead on Safqa. |
 | **Cloud Development Intern** · AWS Cloud Innovation Center · Feb–Jun 2026 | Built the alerts & notifications system for an AI-powered admissions platform on AWS serverless, as part of a 9-person team. |
-| **BSc Cybersecurity** · Bahrain Polytechnic · 2021–2026 | Graduation SOC lab, network security architecture and cloud coursework. |
+| **Bachelor of ICT, Cybersecurity** · Bahrain Polytechnic · 2021–2026 | Graduation SOC lab, network security architecture and cloud coursework. |
 
 ---
 
